@@ -9,7 +9,7 @@ Una pista solo entra si **la grabación y la composición están libres a la vez
 
 | Qué | Cuándo está libre (criterio prudente) |
 |---|---|
-| Composición | Autor fallecido hace más de 80 años (España) **o** obra marcada CC0 / Public Domain Mark por su fuente |
+| Composición | Autor fallecido hace más de 80 años (España), **siempre** (aunque la fuente la marque como dominio público, eso suele valer solo para EE. UU.) |
 | Grabación | Publicada antes de 1963 (UE) **o** marcada CC0 / Public Domain Mark por su fuente |
 
 Ante la duda, **no entra**. Cada entrada guarda fuente, licencia, enlace y fecha de comprobación.
@@ -19,6 +19,7 @@ Ante la duda, **no entra**. Cada entrada guarda fuente, licencia, enlace y fecha
 - `catalog.json`: lista de pistas (`id`, `title`, `composer`, `composer_died`, `performer`, `recorded`, `source_url`,
   `license`, `license_url`, `checked`, `file`, `bytes`, `secs`).
 - `tracks/<id>.mp3`: audio (máx. 15 MB por archivo para que jsDelivr lo sirva).
+- `tools/candidatos.tsv` + `tools/add_batch.py`: primera tanda de 31 candidatas; cada una pasa la comprobación al añadirse.
 - `tools/add_track.py`: añade una pista desde Internet Archive comprobando su licencia y la convierte con FFmpeg.
 
 ## Cómo se sirve

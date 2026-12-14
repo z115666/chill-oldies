@@ -41,8 +41,9 @@ def main() -> None:
     md = m.get("metadata", {})
     lic = str(md.get("licenseurl", ""))
     year = int(re.match(r"\d{4}", str(md.get("date", "9999"))).group()) if re.match(r"\d{4}", str(md.get("date", ""))) else 9999
-    by_mark = any(p in lic for p in PD)
-    by_age = year < 1963 and a.died is not None and dt.date.today().year - a.died > 80
+    composer_free = a.died is not None and dt.date.today().year - a.died > 80
+    by_mark = any(p in lic for p in PD) and composer_free
+    by_age = year < 1963 and composer_free
     if not (by_mark or by_age):
         sys.exit(f"NO entra: licencia «{lic or 'sin licencia'}», año {year}, autor fallecido {a.died}")
     mp3s = [f["name"] for f in m.get("files", []) if f["name"].lower().endswith(".mp3")]
