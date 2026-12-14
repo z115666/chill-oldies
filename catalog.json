@@ -479,7 +479,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-18287-killarney-jukebox-18287-killarney.mp3",
    "bytes": 3193670,
-   "secs": 200
+   "secs": 200,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-124280-killarney-jukebox-124280-killarney",
@@ -494,7 +497,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-124280-killarney-jukebox-124280-killarney.mp3",
    "bytes": 2920324,
-   "secs": 182
+   "secs": 182,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-201915-kathleen-mavourneen-jukebox-201915-kathleen-mavourneen",
@@ -509,7 +515,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-201915-kathleen-mavourneen-jukebox-201915-kathleen-mavourneen.mp3",
    "bytes": 2814581,
-   "secs": 176
+   "secs": 176,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-130002-kathleen-mavourneen-jukebox-130002-kathleen-mavourneen",
@@ -524,7 +533,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-130002-kathleen-mavourneen-jukebox-130002-kathleen-mavourneen.mp3",
    "bytes": 3385513,
-   "secs": 212
+   "secs": 212,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-18289-kathleen-mavourneen-jukebox-18289-kathleen-mavourneen",
@@ -539,7 +551,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-18289-kathleen-mavourneen-jukebox-18289-kathleen-mavourneen.mp3",
    "bytes": 3162323,
-   "secs": 198
+   "secs": 198,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-39235-i-ll-take-you-home-again-kathleen-jukebox-39235-i-ll-take-you-",
@@ -554,7 +569,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-39235-i-ll-take-you-home-again-kathleen-jukebox-39235-i-ll-take-you-.mp3",
    "bytes": 2811237,
-   "secs": 176
+   "secs": 176,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-747960-i-ll-take-you-home-again-kathleen-jukebox-747960-i-ll-take-yo",
@@ -569,7 +587,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-747960-i-ll-take-you-home-again-kathleen-jukebox-747960-i-ll-take-yo.mp3",
    "bytes": 989771,
-   "secs": 62
+   "secs": 62,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-14341-irish-reels-medley-no-4-jukebox-14341-irish-reels-medley-no-4",
@@ -584,7 +605,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-14341-irish-reels-medley-no-4-jukebox-14341-irish-reels-medley-no-4.mp3",
    "bytes": 2954179,
-   "secs": 185
+   "secs": 185,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-34199-medley-of-irish-reels-jukebox-34199-medley-of-irish-reels",
@@ -599,7 +623,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-34199-medley-of-irish-reels-jukebox-34199-medley-of-irish-reels.mp3",
    "bytes": 2978421,
-   "secs": 186
+   "secs": 186,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-134903-my-wild-irish-rose-jukebox-134903-my-wild-irish-rose",
@@ -614,7 +641,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-134903-my-wild-irish-rose-jukebox-134903-my-wild-irish-rose.mp3",
    "bytes": 2978421,
-   "secs": 186
+   "secs": 186,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-1790031-my-wild-irish-rose-jukebox-1790031-my-wild-irish-rose",
@@ -629,7 +659,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-1790031-my-wild-irish-rose-jukebox-1790031-my-wild-irish-rose.mp3",
    "bytes": 2862646,
-   "secs": 179
+   "secs": 179,
+   "tags": [
+    "irlanda"
+   ]
   },
   {
    "id": "loc-jukebox-119813-my-old-kentucky-home-jukebox-119813-my-old-kentucky-home",
@@ -644,7 +677,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-119813-my-old-kentucky-home-jukebox-119813-my-old-kentucky-home.mp3",
    "bytes": 1980752,
-   "secs": 124
+   "secs": 124,
+   "tags": [
+    "oeste"
+   ]
   },
   {
    "id": "loc-jukebox-15602-my-old-kentucky-home-jukebox-15602-my-old-kentucky-home",
@@ -659,7 +695,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-15602-my-old-kentucky-home-jukebox-15602-my-old-kentucky-home.mp3",
    "bytes": 3094195,
-   "secs": 193
+   "secs": 193,
+   "tags": [
+    "oeste"
+   ]
   },
   {
    "id": "loc-jukebox-119795-old-folks-at-home-jukebox-119795-old-folks-at-home",
@@ -674,7 +713,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-119795-old-folks-at-home-jukebox-119795-old-folks-at-home.mp3",
    "bytes": 2439253,
-   "secs": 152
+   "secs": 152,
+   "tags": [
+    "oeste"
+   ]
   },
   {
    "id": "loc-jukebox-11695-old-folks-at-home-jukebox-11695-old-folks-at-home",
@@ -689,7 +731,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-11695-old-folks-at-home-jukebox-11695-old-folks-at-home.mp3",
    "bytes": 2180955,
-   "secs": 136
+   "secs": 136,
+   "tags": [
+    "oeste"
+   ]
   },
   {
    "id": "loc-jukebox-29904-old-folks-at-home-swanee-river-jukebox-29904-old-folks-at-home",
@@ -704,7 +749,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-29904-old-folks-at-home-swanee-river-jukebox-29904-old-folks-at-home.mp3",
    "bytes": 2747707,
-   "secs": 172
+   "secs": 172,
+   "tags": [
+    "oeste"
+   ]
   },
   {
    "id": "loc-jukebox-189585-i-dream-of-jeanie-with-the-light-brown-hair-jukebox-189585-i-",
@@ -719,7 +767,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-189585-i-dream-of-jeanie-with-the-light-brown-hair-jukebox-189585-i-.mp3",
    "bytes": 3256364,
-   "secs": 203
+   "secs": 203,
+   "tags": [
+    "oeste"
+   ]
   },
   {
    "id": "loc-jukebox-422372-home-sweet-home-jukebox-422372-home-sweet-home",
@@ -734,7 +785,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-422372-home-sweet-home-jukebox-422372-home-sweet-home.mp3",
    "bytes": 3317804,
-   "secs": 207
+   "secs": 207,
+   "tags": [
+    "oeste"
+   ]
   },
   {
    "id": "loc-jukebox-5742-home-sweet-home-jukebox-5742-home-sweet-home",
@@ -749,7 +803,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-5742-home-sweet-home-jukebox-5742-home-sweet-home.mp3",
    "bytes": 3024396,
-   "secs": 189
+   "secs": 189,
+   "tags": [
+    "oeste"
+   ]
   },
   {
    "id": "loc-jukebox-121603-home-sweet-home-jukebox-121603-home-sweet-home",
@@ -764,7 +821,10 @@
    "checked": "2026-12-14",
    "file": "tracks/loc-jukebox-121603-home-sweet-home-jukebox-121603-home-sweet-home.mp3",
    "bytes": 2093601,
-   "secs": 131
+   "secs": 131,
+   "tags": [
+    "oeste"
+   ]
   }
  ]
 }
