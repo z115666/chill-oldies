@@ -51,6 +51,9 @@ def main() -> None:
     if not name:
         sys.exit("el ítem no tiene MP3")
     tid = re.sub(r"[^a-z0-9]+", "-", f"{a.ident}-{Path(name).stem}".lower()).strip("-")[:80]
+    if (ROOT / "tracks" / f"{tid}.mp3").exists():
+        print(f"ya estaba: {tid}")
+        return
     raw = ROOT / "tracks" / f"{tid}.src"
     urllib.request.urlretrieve(f"https://archive.org/download/{a.ident}/{urllib.request.quote(name)}", raw)  # noqa: S310  # nosec B310
     out = ROOT / "tracks" / f"{tid}.mp3"
