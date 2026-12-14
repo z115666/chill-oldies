@@ -465,21 +465,6 @@
    "file": "tracks/musopenchopinwaltzop69no1-f-chopin-waltz-in-a-flat-major-op-69-no-1-luke-faulkne.mp3",
    "bytes": 3975213,
    "secs": 248
-  },
-  {
-   "id": "moonlightsonata-845-sonata-no-14-in-c-sharp-minor-moonlight-op-27-no-2-iii-prest",
-   "title": "Moonlight Sonata",
-   "composer": "Ludwig van Beethoven",
-   "composer_died": 1827,
-   "performer": "Ludwig van Beethoven / Paul Pitman",
-   "recorded": 9999,
-   "source_url": "https://archive.org/details/MoonlightSonata_845",
-   "license": "Public Domain Mark / CC0",
-   "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "checked": "2026-12-14",
-   "file": "tracks/moonlightsonata-845-sonata-no-14-in-c-sharp-minor-moonlight-op-27-no-2-iii-prest.mp3",
-   "bytes": 7900308,
-   "secs": 494
   }
  ]
 }
