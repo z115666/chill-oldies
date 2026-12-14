@@ -1,6 +1,6 @@
 # chill-oldies
 
-Música antigua de **dominio público** para el botón «Oldies en otra habitación» del modo Chill de Nightcore Studio
+Música antigua de **dominio público** para el botón «Oldies en otra habitación» del modo Chill de NSt
 (y de la futura app Chill). / *Public-domain oldies for the «Oldies in another room» button of Chill.*
 
 ## Regla de entrada / Admission rule
