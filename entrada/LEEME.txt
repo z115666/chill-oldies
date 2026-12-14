@@ -1,0 +1,1 @@
+Deja aquí los MP3 descargados de tools/candidatos_cc.tsv con el nombre <id>.mp3 (esta carpeta no se sube).

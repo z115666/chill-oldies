@@ -12,6 +12,10 @@ Una pista solo entra si **la grabación y la composición están libres a la vez
 | Composición | Autor fallecido hace más de 80 años (España), **siempre** (aunque la fuente la marque como dominio público, eso suele valer solo para EE. UU.) |
 | Grabación | Publicada antes de 1963 (UE) **o** marcada CC0 / Public Domain Mark por su fuente |
 
+**O bien** la ha liberado su propio autor con **CC0** o **CC BY** (vale en todo el mundo, también en España, aunque el
+autor viva). Con CC BY la app muestra siempre el crédito. **No entran** licencias NC (no comercial), ND (sin obras
+derivadas: le aplicamos el efecto de habitación) ni SA.
+
 Ante la duda, **no entra**. Cada entrada guarda fuente, licencia, enlace y fecha de comprobación.
 
 ## Estructura
@@ -20,6 +24,7 @@ Ante la duda, **no entra**. Cada entrada guarda fuente, licencia, enlace y fecha
   `license`, `license_url`, `checked`, `file`, `bytes`, `secs`).
 - `tracks/<id>.mp3`: audio (máx. 15 MB por archivo para que jsDelivr lo sirva).
 - `tools/candidatos.tsv` + `tools/add_batch.py`: primera tanda de 31 candidatas; cada una pasa la comprobación al añadirse.
+- `tools/candidatos_cc.tsv` + `tools/add_local.py`: segunda tanda (CC BY de sus autores); se descargan a mano en `entrada/` desde su página, donde se comprueba la licencia.
 - `tools/add_track.py`: añade una pista desde Internet Archive comprobando su licencia y la convierte con FFmpeg.
 
 ## Cómo se sirve
